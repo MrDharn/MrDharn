@@ -47,12 +47,10 @@ I'm an enthusiastic software developer with a focus on using the MERN Stack to c
 
 - Authentication & Authorization Systems
 - Student Management Systems
-- Inventory Management Systems
-- E-commerce Backends
-- Rental & Property Management Platforms
+- Smart Inventory and management system
+- Digital wallet and payment Processing system
 - RESTful APIs
-- Full-Stack MERN Applications
-
+- My Portfolio
 ---
 
 
@@ -63,7 +61,7 @@ I'm an enthusiastic software developer with a focus on using the MERN Stack to c
 
 ---
 
-### 💡 Developer Philosophy
+### 💡 Philosophy
 
 > "Write clean code, build scalable systems, and never stop learning."
 
