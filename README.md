@@ -58,7 +58,7 @@ I'm an enthusiastic software developer with a focus on using the MERN Stack to c
 
 - GitHub: https://github.com/mrDharn
 - Email: mydharn@gmail.com
-- portfolio: https://dharnportfolio-7wb6a7h9i-dharns-projects.vercel.app
+- portfolio: https://dharnportfolio.vercel.app/
 
 ---
 
